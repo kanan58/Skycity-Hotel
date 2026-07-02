@@ -1,1 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skycity Hotel | Luxury Accommodations</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.85));
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="S1.png" alt="Skycity Hotel Logo" class="h-14 w-auto object-contain" onerror="this.src='https://placehold.co/150x50/0f172a/f8fafc?text=Skycity+Logo'">
+                <div class="flex flex-col">
+                    <span class="font-bold text-xl tracking-wide text-white">Skycity Hotel</span>
+                    <span class="text-xs text-amber-500 font-medium tracking-widest uppercase">ስካይሲቲ ሆቴል</span>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#hero" class="hover:text-amber-500 transition-colors">Overview</a>
+                <a href="#rooms" class="hover:text-amber-500 transition-colors">Rooms</a>
+                <a href="#dining" class="hover:text-amber-500 transition-colors">Dining</a>
+                <a href="#events" class="hover:text-amber-500 transition-colors">Events</a>
+            </nav>
+
+            <div class="hidden sm:flex items-center gap-4">
+                <div class="flex bg-slate-800 p-1 rounded-lg text-xs font-semibold border border-slate-700">
+                    <button onclick="switchLang('en')" id="lang-en" class="px-3 py-1.5 rounded-md bg-amber-500 text-slate-950 transition-all">EN</button>
+                    <button onclick="switchLang('am')" id="lang-am" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">አማ</button>
+                </div>
+                <a href="tel:0903969798" class="bg-amber-500 hover:bg-amber-400 text-slate-950 px-5 py-2.5 rounded-xl font-bold text-sm tracking-wide shadow-lg shadow-amber-500/10 flex items-center gap-2 transition-all active:scale-95">
+                    <i class="fa-solid fa-phone"></i>
+                    <span data-en="Call Reception" data-am="ሪሴፕሽን ይደውሉ">Call Reception</span>
+                </a>
+            </div>
+
+            <button onclick="toggleMobileMenu()" class="md:hidden text-slate-400 hover:text-white text-2xl focus:outline-none">
+                <i id="menu-icon" class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 py-4 space-y-3 transition-all">
+            <a href="#hero" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-amber-500 py-2 font-medium">Overview</a>
+            <a href="#rooms" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-amber-500 py-2 font-medium">Rooms</a>
+            <a href="#dining" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-amber-500 py-2 font-medium">Dining</a>
+            <a href="#events" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-amber-500 py-2 font-medium">Events</a>
+            <div class="pt-4 border-t border-slate-800 flex flex-col gap-4">
+                <div class="flex justify-center bg-slate-800 p-1 rounded-lg text-xs font-semibold border border-slate-700 w-full max-w-[200px] mx-auto">
+                    <button onclick="switchLang('en')" class="w-1/2 py-1.5 rounded-md bg-amber-500 text-slate-950">EN</button>
+                    <button onclick="switchLang('am')" class="w-1/2 py-1.5 rounded-md text-slate-400">አማ</button>
+                </div>
+                <a href="tel:0903969798" class="w-full justify-center bg-amber-500 text-slate-950 py-3 rounded-xl font-bold text-center flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <span data-en="Call Reception" data-am="ሪሴፕሽን ይደውሉ">Call Reception</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="relative min-h-[85vh] flex items-center justify-center overflow-hidden">
+        <img src="S8.png" alt="Skycity Hotel Building Exterior" class="absolute inset-0 w-full h-full object-cover z-0" onerror="this.src='https://placehold.co/1920x1080/1e293b/f8fafc?text=Skycity+Hotel+Building'">
+        
+        <video autoplay loop muted playsinline class="absolute min-w-full min-h-full object-cover opacity-20 mix-blend-screen z-1">
+            <source src="V1.mov" type="video/mp4">
+        </video>
+
+        <div class="absolute inset-0 gradient-overlay z-10"></div>
+
+        <div class="relative z-20 max-w-4xl mx-auto text-center px-4 mt-12">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-500 text-xs font-semibold tracking-wider uppercase mb-6">
+                <i class="fa-solid fa-star text-[10px]"></i> Premium Comfort & Stay
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                <span data-en="Modern Elegance &" data-am="ዘመናዊ ውበት እና">Modern Elegance &</span><br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r join-gradient from-amber-400 via-amber-200 to-amber-500" data-en="Exquisite Architecture" data-am="አስደናቂ የስነ-ህንፃ ጥበብ">Exquisite Architecture</span>
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed" data-en="Experience the landmark striking design of our modern multi-story complex. From luxury suites to state-of-the-art facilities, your perfect stay starts right here." data-am="የዘመናዊው ባለ ብዙ ፎቅ ህንፃችንን አስደናቂ ዲዛይን ይመልከቱ። ከቅንጦት ክፍሎች እስከ ዘመናዊ መገልገያዎች፡ ፍጹም እረፍትዎ ከዚህ ይጀምራል።">
+                Experience the landmark striking design of our modern multi-story complex. From luxury suites to state-of-the-art facilities, your perfect stay starts right here.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="tel:0903969798" class="w-full sm:w-auto bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-xl shadow-amber-500/20 transition-all transform hover:-translate-y-0.5 text-base flex items-center justify-center gap-3">
+                    <span data-en="Book Stay From ETB 5,176" data-am="ከ ETB 5,176 ጀምሮ ቦታ ያስይዙ">Book Stay From ETB 5,176</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4" data-en="Our Premium Accommodations" data-am="የክፍል አማራጮቻችን">Our Premium Accommodations</h2>
+            <p class="text-slate-400" data-en="Explore an exceptional range of space configurations tailored perfectly for ultra-comfort, pristine interior detailing, and scenic city views." data-am="ለከፍተኛ ምቾት፣ ለንፁህ የውስጥ አካል ዝርዝር ሁኔታ እና ለከተማ እይታዎች ተስማሚ የሆኑ ልዩ ልዩ ክፍሎችን ያስሱ።">Explore an exceptional range of space configurations tailored perfectly for ultra-comfort, pristine interior detailing, and scenic city views.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-800/50 border border-slate-800 rounded-2xl overflow-hidden group hover:border-slate-700 transition-all">
+                <div class="relative h-64 sm:h-72 overflow-hidden bg-slate-900">
+                    <img src="S4.png" alt="Executive Sweet Rooms" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/1e293b/f8fafc?text=Sweet+Room+S4.png'">
+                    <span class="absolute top-4 left-4 bg-amber-500 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-lg shadow-md uppercase">65 m² Space</span>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <h3 class="text-2xl font-bold text-white mb-3" data-en="Executive Sweet Rooms" data-am="ኤግዚኪዩቲቭ ስዊት ክፍሎች">Executive Sweet Rooms</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6" data-en="Perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding." data-am="ከከፍተኛ የቅንጦት አቀማመጦች እና ምቹ አልጋዎች ጋር ያለምንም እንከን የተጣመረ የስራ ቦታ ፍጹም ሚዛን።">
+                        Perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+                        <span class="text-xs text-slate-400 font-medium tracking-wide flex items-center gap-1.5"><i class="fa-solid fa-bed text-amber-500"></i> King Bed Config</span>
+                        <span class="text-amber-500 font-bold text-lg">ETB 5,176<span class="text-xs text-slate-500 font-normal">/night</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800/50 border border-slate-800 rounded-2xl overflow-hidden group hover:border-slate-700 transition-all">
+                <div class="relative h-64 sm:h-72 overflow-hidden bg-slate-900">
+                    <img src="S3.png" alt="Normal Standard Executive Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/1e293b/f8fafc?text=Standard+Room+S3.png'">
+                    <span class="absolute top-4 left-4 bg-slate-700 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-md uppercase">Standard Luxury</span>
+                </div>
+                <div class="p-6 sm:p-8">
+                    <h3 class="text-2xl font-bold text-white mb-3" data-en="Standard Executive Rooms" data-am="ስታንዳርድ ኤግዚኪዩቲቭ ክፍሎች">Standard Executive Rooms</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6" data-en="Pragmatic configurations loaded with high-speed internet areas, premium dynamic natural illumination, elegant design accents, and direct layout access." data-am="ከፍተኛ ፍጥነት ያለው የኢንተርኔት ቦታዎች፣ ፕሪሚየም የተፈጥሮ ብርሃን፣ የሚያምር ዲዛይን እና ቀጥተኛ መገልገያዎችን የያዘ ምቹ ክፍል።">
+                        Pragmatic configurations loaded with high-speed internet areas, premium dynamic natural illumination, elegant design accents, and direct layout access.
+                    </p>
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-800">
+                        <span class="text-xs text-slate-400 font-medium tracking-wide flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-500"></i> Included Breakfast</span>
+                        <span class="text-slate-300 font-bold text-base">Contact Options</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dining" class="bg-slate-950/60 py-24 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-amber-500 text-xs font-bold tracking-widest uppercase block">Culinary Arts & Experience</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl" data-en="World-Class Fine Dining & Local Flavors" data-am="ዓለም አቀፍ ደረጃቸውን የጠበቁ ምግቦች">World-Class Fine Dining & Local Flavors</h2>
+                    <p class="text-slate-400 text-sm sm:text-base leading-relaxed" data-en="Indulge your palate in rich tastes. Skycity Hotel is renowned for serving both traditional delicacies, fresh Middle Eastern spreads, and artisanal gourmet treats crafted daily by our culinary specialists." data-am="ጣዕምዎን በበለጸጉ አማራጮች ያርኩ። ስካይሲቲ ሆቴል በየቀኑ በምግብ ስፔሻሊስቶቻችን የሚዘጋጁ ባህላዊ ምግቦችን፣ ትኩስ የመካከለኛው ምስራቅ ምግቦችን እና ልዩ ጣፋጮችን በማቅረብ ይታወቃል።">
+                        Indulge your palate in rich tastes. Skycity Hotel is renowned for serving both traditional delicacies, fresh Middle Eastern spreads, and artisanal gourmet treats crafted daily by our culinary specialists.
+                    </p>
+                    <div class="pt-4 grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-900 border border-slate-800 rounded-xl">
+                            <i class="fa-solid fa-utensils text-amber-500 text-lg mb-2"></i>
+                            <h4 class="font-bold text-white text-sm mb-1">Middle Eastern</h4>
+                            <p class="text-slate-500 text-xs">Authentic & Rich Spices</p>
+                        </div>
+                        <div class="p-4 bg-slate-900 border border-slate-800 rounded-xl">
+                            <i class="fa-solid fa-mug-hot text-amber-500 text-lg mb-2"></i>
+                            <h4 class="font-bold text-white text-sm mb-1">Local & Indian</h4>
+                            <p class="text-slate-500 text-xs">Diverse Dining Profiles</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-2 gap-4">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl h-80 bg-slate-900">
+                        <img src="S7.png" alt="Gourmet Platter Display" class="w-full h-full object-cover hover:scale-102 transition-transform duration-300" onerror="this.src='https://placehold.co/400x50/1e293b/f8fafc?text=Food+S7.png'">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-2xl h-80 mt-6 bg-slate-900">
+                        <img src="S6.png" alt="Signature Restaurant Serving" class="w-full h-full object-cover hover:scale-102 transition-transform duration-300" onerror="this.src='https://placehold.co/400x50/1e293b/f8fafc?text=Food+S6.png'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800">
+        <div class="bg-gradient-to-r from-slate-850 to-slate-800 rounded-3xl overflow-hidden border border-slate-800 shadow-xl grid md:grid-cols-12 items-stretch">
+            <div class="p-8 sm:p-12 md:col-span-7 flex flex-col justify-center space-y-6">
+                <span class="text-amber-500 text-xs font-bold tracking-widest uppercase block">Banquets & Meetings</span>
+                <h2 class="text-3xl font-bold tracking-tight text-white" data-en="Meeting & Wedding Hall Layouts" data-am="የስብሰባ እና ሰርግ አዳራሾች">Meeting & Wedding Hall Layouts</h2>
+                <p class="text-slate-400 text-sm leading-relaxed" data-en="Host your hallmark events within our state-of-the-art multipurpose hall. Configured cleanly to secure seamless operations for corporate conferences, high-profile summits, or grand wedding receptions." data-am="በዘመናዊው ባለብዙ አገልግሎት አዳራሻችን ውስጥ ታላላቅ ዝግጅቶችዎን ያስተናግዱ። ለድርጅት ስብሰባዎች፣ ለከፍተኛ ጉባኤዎች ወይም ለታላላቅ የሰርግ ግብዣዎች ምቹ ተደርጎ የተዘጋጀ።">
+                    Host your hallmark events within our state-of-the-art multipurpose hall. Configured cleanly to secure seamless operations for corporate conferences, high-profile summits, or grand wedding receptions.
+                </p>
+                <ul class="space-y-2 text-sm text-slate-300">
+                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-amber-500 text-xs"></i> High capacity audiovisual setup</li>
+                    <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-amber-500 text-xs"></i> Adaptable room layouts & lighting accents</li>
+                </ul>
+                <div class="pt-4">
+                    <a href="tel:0903969798" class="inline-flex items-center gap-2 text-amber-500 hover:text-amber-400 font-bold text-sm tracking-wide group">
+                        <span data-en="Inquire For Event Bookings" data-am="ስለ አዳራሽ ኪራይ ይጠይቁ">Inquire For Event Bookings</span>
+                        <i class="fa-solid fa-arrow-right transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="md:col-span-5 min-h-[300px] relative bg-slate-900">
+                <img src="S2.png" alt="Grand Ballroom and Conference Space Layout" class="absolute inset-0 w-full h-full object-cover" onerror="this.src='https://placehold.co/500x500/1e293b/f8fafc?text=Events+S2.png'">
+            </div>
+        </div>
+    </section>
+
+    <div class="fixed bottom-6 right-6 z-50 sm:hidden">
+        <a href="tel:0903969798" class="bg-amber-500 text-slate-950 h-14 w-14 rounded-full shadow-2xl flex items-center justify-center text-xl hover:bg-amber-400 active:scale-90 transition-all border border-amber-600">
+            <i class="fa-solid fa-phone-volume animate-pulse"></i>
+        </a>
+    </div>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 text-center text-xs text-slate-500">
+        <p>&copy; 2026 Skycity Hotel. Premium Accommodations Platform Benchmarks. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Language localization dictionary
+        const translations = {
+            en: {
+                title: "Skycity Hotel | Luxury Accommodations"
+            },
+            am: {
+                title: "ስካይሲቲ ሆቴል | ምቹ እረፍት"
+            }
+        };
+
+        // Switch Language function without page refresh
+        function switchLang(lang) {
+            const elements = document.querySelectorAll('[data-en]');
+            elements.forEach(el => {
+                if (lang === 'am') {
+                    el.textContent = el.getAttribute('data-am');
+                } else {
+                    el.textContent = el.getAttribute('data-en');
+                }
+            });
+
+            // Handle active toggle style buttons
+            const btnEn = document.getElementById('lang-en');
+            const btnAm = document.getElementById('lang-am');
+            
+            if (lang === 'am') {
+                btnAm.className = "px-3 py-1.5 rounded-md bg-amber-500 text-slate-950 transition-all";
+                btnEn.className = "px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all";
+                document.title = translations.am.title;
+            } else {
+                btnEn.className = "px-3 py-1.5 rounded-md bg-amber-500 text-slate-950 transition-all";
+                btnAm.className = "px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all";
+                document.title = translations.en.title;
+            }
+        }
+
+        // Responsive navbar handler
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = "fa-solid fa-xmark";
+            } else {
+                menu.classList.add('hidden');
+                icon.className = "fa-solid fa-bars";
+            }
+        }
+    </script>
+</body>
+</html>
 
